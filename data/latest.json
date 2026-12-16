@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-15",
-  "timestamp": "2026-12-15T16:00:06Z",
+  "date": "2026-12-16",
+  "timestamp": "2026-12-16T16:00:07Z",
   "agency": "Creedmoor NC PD",
-  "plates_detected_30d": 121370,
-  "searches_30d": 34,
-  "hotlist_hits_30d": 176,
+  "plates_detected_30d": 121522,
+  "searches_30d": 33,
+  "hotlist_hits_30d": 172,
   "cameras": 10
 }
