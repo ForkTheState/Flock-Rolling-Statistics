@@ -430,5 +430,13 @@
     "searches_30d": 35,
     "hotlist_hits_30d": 154,
     "cameras": 10
+  },
+  {
+    "date": "2026-12-21",
+    "timestamp": "2026-12-21T16:00:10Z",
+    "plates_detected_30d": 121459,
+    "searches_30d": 29,
+    "hotlist_hits_30d": 155,
+    "cameras": 10
   }
 ]
